@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:fillViewport="true"
+    tools:context=".PenjemputanActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <Button
+            android:id="@+id/kembali_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/button_background_green"
+            android:drawableStart="@android:drawable/ic_media_previous" 
+            android:padding="12dp"
+            android:text="Kembali"
+            android:textColor="@android:color/white" />
+
+        <TextView
+            android:id="@+id/info_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Informasi Penjemputan"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="#E0E0E0" />
+
+        <EditText
+            android:id="@+id/alamat_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/input_background"
+            android:hint="Alamat penjemputan"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/nama_penerima_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/input_background"
+            android:hint="Nama penerima"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/nomor_hp_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/input_background"
+            android:hint="Nomor handphone"
+            android:inputType="phone"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/info_lainnya_input"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/input_background"
+            android:gravity="top"
+            android:hint="Informasi lainnya (opsional)"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/jadwal_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jadwal Penjemputan"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="#E0E0E0" />
+
+        <EditText
+            android:id="@+id/waktu_penjemputan_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/input_background"
+            android:clickable="true"
+            android:focusable="false"
+            android:hint="waktu penjemputan"
+            android:padding="12dp" />
+
+        <EditText
+            android:id="@+id/tanggal_penjemputan_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/input_background"
+            android:clickable="true"
+            android:focusable="false"
+            android:hint="Tanggal penjemputan (dd/mm/yy)"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/lanjut_button"
+            android:layout_width="128dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/button_background_green"
+            android:text="Lanjut"
+            android:textColor="@android:color/white" />
+
+    </LinearLayout>
+
+</ScrollView>
